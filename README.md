@@ -1,6 +1,14 @@
-# Logisim-ITA AI 操作层
+# Logisim-ITA Agent
 
-用 JSON-RPC 2.0 over stdio 构建和修改 `.circ`、运行 Logisim-ITA 原生仿真并导出报告 PNG。Java host 在同一个 JVM 中使用 Logisim-ITA 的组件库、布线模型、传播器和绘图。Python 客户端只负责编排。
+**让 AI 直接在 Logisim-ITA 里搭电路、跑仿真、出报告图。**
+
+![Logisim-ITA Agent：说需求 → 自动搭建 → 拿 .circ、仿真结果和报告 PNG](docs/readme-hero.svg)
+
+还在 Logisim 里一根根拖导线、截图贴实验报告？这个工具给 Logisim-ITA 加了一层 AI 操作接口：你（或你的 AI 助手）用 JSON-RPC 描述要建什么，它在同一个 JVM 里调用 Logisim-ITA 原生的组件库、布线模型和传播器，把 `.circ` 电路建出来、跑完仿真，再导出可以直接贴进实验报告的 PNG。
+
+- **ITA 原生**：不是给 Logisim-evolution 写的插件再硬凑兼容，组件、布线、仿真全部走 Logisim-ITA 本体，导出的 `.circ` 用原版 Logisim-ITA 直接打开。
+- **不只是生成文件**：能运行原生仿真、按测试向量逐项验证、导出各输入状态的报告图集，生成完当场知道对不对。
+- **开箱有样例**：Windows 发行包 `outputs/` 里有半加器、带隧道和分线器的多路选择器、四位寄存器，以及它们的报告 PNG 和测试向量结果。
 
 ## Windows 启动
 

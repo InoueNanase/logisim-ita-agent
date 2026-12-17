@@ -46,9 +46,12 @@ final class NativeCore {
     static LogisimFile create(String name) {
         StrictLoader loader = new StrictLoader();
         LogisimFile file = LogisimFile.createNew(loader);
-        for (Library library : loader.getBuiltin().getLibraries()) {
-            if (!file.getLibraries().contains(library)) file.addLibrary(library);
-        }
+        // Do not attach every built-in library here: LogisimFile.createNew()
+        // adds none, and Edits.ensureLibrary() declares each library on
+        // demand when its first component is added. Attaching all of them
+        // (including #TTL, which original Logisim 2.7.1 does not have) makes
+        // every exported .circ pop an error dialog in 2.7.1 even when no
+        // component uses that library.
         file.getMainCircuit().setName(name);
         return file;
     }
@@ -63,6 +66,17 @@ final class NativeCore {
     static AddTool find(LogisimFile file, String category, String name) {
         for (Library library : file.getLibraries()) {
             if (library.getName().equals(category)) return find(library, name);
+        }
+        // New projects no longer carry every built-in library up front (see
+        // create() above), so fall back to the built-ins and attach the one
+        // actually used. The native writer only emits a <lib> declaration
+        // for libraries present in the file, and a component needs its
+        // library present for the saved file to round-trip.
+        for (Library library : file.getLoader().getBuiltin().getLibraries()) {
+            if (library.getName().equals(category)) {
+                file.addLibrary(library);
+                return find(library, name);
+            }
         }
         throw new IllegalArgumentException("Unknown library: " + category);
     }

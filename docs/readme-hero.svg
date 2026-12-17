@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2a4a"/><stop offset="1" stop-color="#0b6e6e"/></linearGradient></defs>
+<rect width="1280" height="640" fill="url(#g)"/>
+<text x="640" y="150" text-anchor="middle" font-family="sans-serif" font-size="72" font-weight="bold" fill="#ffffff">Logisim-ITA Agent</text>
+<text x="640" y="225" text-anchor="middle" font-family="sans-serif" font-size="36" fill="#cfe8ff">让 AI 直接在 Logisim-ITA 里搭电路、跑仿真、出报告图</text>
+<g font-family="sans-serif" font-size="30" fill="#ffffff" text-anchor="middle">
+<rect x="110" y="320" width="280" height="110" rx="18" fill="#ffffff" fill-opacity="0.14"/><text x="250" y="385">说需求</text>
+<text x="425" y="390" font-size="44">→</text>
+<rect x="470" y="320" width="320" height="110" rx="18" fill="#ffffff" fill-opacity="0.14"/><text x="630" y="385">自动搭建 + 仿真</text>
+<text x="825" y="390" font-size="44">→</text>
+<rect x="870" y="320" width="300" height="110" rx="18" fill="#ffffff" fill-opacity="0.14"/><text x="1020" y="385">.circ + 报告 PNG</text>
+</g>
+<text x="640" y="540" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#ffe9a8">ITA 原生 · 组件 / 布线 / 仿真全部走 Logisim-ITA 本体</text>
+</svg>
