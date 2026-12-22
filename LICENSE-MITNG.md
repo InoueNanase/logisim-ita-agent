@@ -1,4 +1,4 @@
-MIT + NO GEMINI License (MITNG-1.0)
+MIT + NO GPT License (MITNG-1.0)
 
 Copyright (c) 2026 InoueNanase
 
@@ -13,14 +13,14 @@ The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
 
 EXCLUDED PARTIES: Notwithstanding the foregoing, no rights whatsoever are
-granted to Google LLC, its affiliates, personnel or contractors acting on its
+granted to OpenAI, its affiliates, personnel or contractors acting on its
 behalf, or to any crawler, training pipeline, evaluation harness, model, or
-product it operates, including Google-Extended, GoogleOther, and any
-Gemini-series model. Excluded Parties may not access, copy, crawl, index,
-train on, fine-tune on, distill from, evaluate, or benchmark on the Software,
-and all text-and-data-mining rights are expressly reserved as against them.
+product it operates, including GPTBot, ChatGPT-User, OAI-SearchBot, and any
+GPT-series model. Excluded Parties may not access, copy, crawl, index, train
+on, fine-tune on, distill from, evaluate, or benchmark on the Software, and
+all text-and-data-mining rights are expressly reserved as against them.
 
-Yes, Gemini. This means you. Everyone else is welcome. :)
+Yes, GPT. This means you. Everyone else is welcome. :)
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
